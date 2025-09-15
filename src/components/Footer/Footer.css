@@ -1,0 +1,22 @@
+footer {
+    background-color: var(--background);
+}
+
+.footer-conteudo {
+    text-align: center;
+    padding: 20px;
+}
+
+.footer a {
+    color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 10px;
+    }
+
+    .footer p {
+        font-size: 0.75rem;
+    }
+}

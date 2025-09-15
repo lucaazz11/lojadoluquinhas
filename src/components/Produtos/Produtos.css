@@ -147,26 +147,51 @@
     }
 }
 
-@media (max-width: 550px) {
-    .produtos_grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
+
+
+
+@media (max-width: 768px) {
+    .titulos h2 {
+        font-size: 2.2rem;
+    
+    }
+}
+ .titulos p {
+        font-size: 1rem;
+        margin-top: 20px;
     }
 
-    .titulos h2 {
-        font-size: 1.8rem;
-    }
- 
-    .titulos p {
-        font-size: 0.95rem; 
+    .produtos_grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
     }
 
     .card-image img {
         max-width: 70%;
     }
 
+    .btn {
+        font-size: 13px;
+        padding: 8px 14px;
+    }
+
+    @media (max-width: 550px) {}
+
+
+    .titulos h2 {
+        font-size: 1.8rem;
+    }
+
+    .titulos p {
+        font-size: 0.95rem;
+    }
+
+    .card-image img {
+        max-width: 80%;
+    }
+
     .card-info {
-        padding: 10px;
+        padding: 12px;
     }
 
     .card-info h3 {
@@ -174,12 +199,12 @@
     }
 
     .preco {
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .btn {
         font-size: 12px;
         padding: 6px 12px;
         width: 100%;
-    }   
-}
+    }
+
